@@ -34,6 +34,10 @@ This is a simple sh script that manages the process, it will build the kernel, h
 
 ###HOW TO run the SiOO Command Line Tools
 
+try typing `help` in the CLI
+
+#####More Details Coming Soon!
+
 ###HOW-TO run the SiOO Command Line Demos
 
 Note that you need to change to the build directory of the CLI system, and then run `sioo` from that directory or the system won't find the demos(this hassle is a listed bug). The demos do work and are run as commands in the CLI , the demos are named `counter-demo` and `toh-demo`.
@@ -45,6 +49,10 @@ There is a demo for the Missionaries and Cannibals puzzle that comes as a binary
 Lets turn on the actual learning system, "chunking" and see what happens. try `learn -on`. Next type `learn` you should see a statement that says _learn -on_. Lets reinitialize the system to start all over from scratch with `init-soar`, now we are ready for the next step.
 
 Learning changes the entire game in these toy domains. Now lets run the MaC simulation with learning on, try `run 100` you may or may not have to type it again. Note how many Decision Cycles(DC) it took to solve the problem. Now type `init-soar` again and do `run`. There is the magic number; once this domain is fully chunked, the system has found and remembered a set of rules that solves this configuration in optimal execution time.
+
 ###HOW-TO use the demos as Reference Designs
 
+GO to the `cli` directory and read the code. start at main.c
+
+#####More Details Coming Soon!
 
