@@ -52,7 +52,7 @@ Learning changes the entire game in these toy domains. Now lets run the MaC simu
 
 ###HOW-TO use the demos as Reference Designs
 
-GO to the `cli` directory and read the code. start at main.c
+Go to the `cli` directory and read the code. start at main.c. This is terrible advice, but the best available at this time.
 
 #####More Details Coming Soon!
 
