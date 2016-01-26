@@ -18,7 +18,7 @@
 _The Soar Cognitive Architecture_ by John Laird (MIT Press). 
 
 ###HOW TO build the SiOO Libraries and Tools
-You should be able to to build SiOO on any GNU/Linux system by changing into the root of the source tree, then try:
+First, if you look in the `out` directory you will find a set of static libraries with headers and prebuilt elf executables that should run on any GNU/linux libc based system. You should be able to to build SiOO on any GNU/Linux system by changing into the root of the source tree, and trying:
 
 `./make-sioo`
 
