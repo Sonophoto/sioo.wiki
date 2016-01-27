@@ -2,7 +2,9 @@
 
 1. How to build the CLI
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Build-SiOO
+
 2. How to run the CLI
+https://github.com/Sonophoto/sioo/wiki/HOW-TO-Run-SiOO
 
 3. How to run demos in the CLI
 
