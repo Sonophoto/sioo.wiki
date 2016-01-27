@@ -1,6 +1,6 @@
 **We do NOT document Domain Modeling or Production Systems. Sorry.**
 
-**Production Systems** backgrounder:
+**Production Systems** background:
 
  Wikipedia has a decent article on "_Production Systems (Computer Science)_" if you need a starting point on how these types of software systems are used to model intelligent behaviour.
 
