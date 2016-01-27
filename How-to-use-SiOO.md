@@ -17,11 +17,6 @@ https://github.com/Sonophoto/sioo/wiki/HOW-TO-Demo-SiOO
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Use-Embedded-SiOO
 
 
-###HOW TO run the SiOO Command Line Tools
-
-try typing `help` in the CLI
-
-#####More Details Coming Soon!
 
 ###HOW-TO run the SiOO Command Line Demos
 
