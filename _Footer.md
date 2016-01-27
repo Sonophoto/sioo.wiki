@@ -1,1 +1,1 @@
-This page has a custom footer.
+HOME: https://github.com/Sonophoto/sioo/wiki
