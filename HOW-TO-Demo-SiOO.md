@@ -11,7 +11,7 @@ Lets turn on the actual learning system, "chunking" and see what happens. try `l
 Learning changes the entire game in these toy domains. Now lets run the MaC simulation with learning on, try `run 100` you may or may not have to type it again. Note how many Decision Cycles(DC) it took to solve the problem. Now type `init-soar` again and do `run`. There is the magic number; once this domain is fully chunked, the system has found and remembered a set of rules that solves this configuration in optimal execution time.
 
 **Other Demos**
-Restart SiOO from scratch again, just to be sure we clear everything (This IS Alpha software). At the command line you can do either of these:
+Restart `SiOO` from scratch again, just to be sure we clear everything (This IS Alpha software). At the command line you can do either of these:
 
 `counter-demo` and `toh-demo`
 
