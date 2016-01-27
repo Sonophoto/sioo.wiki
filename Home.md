@@ -7,6 +7,7 @@ https://github.com/Sonophoto/sioo/wiki/HOW-TO-Build-SiOO
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Run-SiOO
 
 3. How to run demos in the CLI
+https://github.com/Sonophoto/sioo/wiki/HOW-TO-Demo-SiOO
 
 4. How to use the demos as reference designs.
 
