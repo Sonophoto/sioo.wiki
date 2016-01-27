@@ -1,16 +1,20 @@
-#Using the CLI interface to SiOO.
+#Using the SiOO Production Rule System
 
-1. How to build the CLI
+###How to build the CLI:
+
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Build-SiOO
 
-2. How to run the CLI
+###How to run the CLI:
+
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Run-SiOO
 
-3. How to run demos in the CLI
+###How to run demos in the CLI:
+
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Demo-SiOO
 
-4. How to use the demos as reference designs.
+###How to use the demos as reference designs:
 
+https://github.com/Sonophoto/sioo/wiki/HOW-TO-Use-Embedded-SiOO
 
 **We do NOT document Domain Modeling or Production Systems. Sorry.**
 
