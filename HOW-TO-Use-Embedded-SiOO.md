@@ -33,9 +33,23 @@ Also understand that this system SiOO is a curve ball on all of this: THE primar
 
 
 If you are the C programmer tasked with connecting the kernel to the outside world, that should be very easy.
-Go to the `sioo/cli` directory and read the code. start at main.c.
+Go to the `sioo/cli` directory and read the code. start at main.c. The code in main is written in a sortof Literate Programming style and should quickly show you how to get the API up and running.
 
-Also read commands.c and look specifically at the kernel API call sequence for toh-demo() and counter-demo()
-these functions define their IO callback functions in `sioo/cli/demos/toh
+Also read commands.c and look specifically at the kernel API call sequence for `toh-demo()` and `counter-demo()`
+these functions respectively define their IO callback functions in `sioo/cli/demos/toh.c` and `sioo/cli/demos/counter.c`
+
+Currently the API documentation is still in the C source files for the API. The first file to read is `sioo/kernel/soarapi.c` but also refer to `sioo/kernel/soarkernel.h` for detailed discussions on how the various parts of the system function. Finally you will need (at a minimum) `sioo/kernel/soar_core_api.h`.
+
+Additionally you may find the following headers useful
+
+`sioo/kernel/soar_core_utils.c` These are the Core Utility Functions.
+
+`sioo/kernel/soar_ecore_api.c` This is the Extended Core API (debugging, testing).
+
+`sioo/kernel/soar_ecore_utils.c` This is the Extended Core Utility Functions
+
+`sioo/kernel/debugutils.c` a set of functions that are useful for debugging Production Rules.
+
+
 
 #####More Details Coming Soon!
