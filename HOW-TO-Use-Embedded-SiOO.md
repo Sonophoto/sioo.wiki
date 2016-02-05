@@ -48,10 +48,11 @@ _Test and repeat until you are satisfied with the results._
 **_All Of The Details You Want:_**
 
 If you are the C programmer tasked with connecting the kernel to the outside world, that should be very easy.
-Go to the `sioo/cli` directory and read the code. start at main.c. The code in main is written in a sort-of Literate Programming style and should quickly show you how to get the API up and running.
+Go to the `sioo/cli` directory and read the code starting at `sioo/cli/main.c`. The code in main is written in a sort-of Literate Programming style and should quickly show you how to get the API up and running and how to shut it down cleanly. 
 
-Also read commands.c and look specifically at the kernel API call sequence for `toh-demo()` and `counter-demo()`
-these functions respectively define their IO callback functions in `sioo/cli/demos/toh.c` and `sioo/cli/demos/counter.c`
+Also read commands.c and look specifically at the kernel API call sequence for `interface_toh_demo()` and `interface_counter_demo()` These show how to reset the kernel, load domain rules, connect your input and output functions and setup other callbacks for the kernel.
+
+Finally, review the input and output functions themselves which are in `sioo/cli/demos/toh.c` and `sioo/cli/demos/counter.c`
 
 Currently the API documentation is still in the C source files for the API. The first file to read is `sioo/kernel/soarapi.c` but also refer to `sioo/kernel/soarkernel.h` for detailed discussions on how the various parts of the system function. Finally you will need (at a minimum) `sioo/kernel/soar_core_api.h`.
 
@@ -65,6 +66,4 @@ Additionally you may find the following headers useful
 
 `sioo/kernel/debugutils.c` a set of functions that are useful for debugging Production Rules.
 
-
-
-#####More Details Coming Soon!
+We will eventually have a purpose built demonstration showing how to setup the kernel, load domain sets, setup callbacks, setup rich input and output, modify runtime parameters, deal with exceptions and close cleanly. Until then, we hope this helps
