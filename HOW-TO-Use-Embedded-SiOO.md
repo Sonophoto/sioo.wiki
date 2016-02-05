@@ -7,9 +7,13 @@ SiOO provides you a "Virtual Machine" that runs a rules "program" that you or yo
 SiOO implements a wikilink: Declarative Language based on the tradition of OPS5/Soar style Production Rule Systems. Also SiOO throws a curve ball on all of this: THE primary difference is that SiOO is specifically built to interface with external data-streams in an embedded environment. So SiOO can be used as a CLI production system to do research problems just like Soar - but - SiOO is an acronym that is saying that the external state(i) and internal working memory(S) are linked in the sense that the State of the system at the end of ANY input cycle IS the state of the external environment (Think S.subscript(i)OO). This seems somewhat subtle at first but it directly informs the approach to designing domain rules. If State updates only come in every N cycles then N-1 cycles can be used for elaborations on memory, plugins executing asynchronous tasks, hypothetical reasoning or dropping into a power saving mode and waiting on an interrupt. Different modes can be used, but the default SiOO mode is to:
 
 ```
-    on_input_get(InputData); // callbacktriggered by an interrupt
+PSEUDOCODE:
+
+    on_input_get(InputData);                   // callbacktriggered by an interrupt
+
         update_working_memory_with(InputData); // Application specific update function using
                                                // API calls into the kernel
+
         run_until_next_input()                 // Runs until an Operator calls the output function
                                                // or Sleep on OP NO CHANGE impasse
                                                // or Runs until next input interrupt
