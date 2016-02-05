@@ -1,6 +1,6 @@
 ###HOW-TO run the SiOO Command Line Demos
 
-**_Note that you need to change to the build directory of the CLI system, and then run `sioo` from that directory or the system won't find all of the files required by the demo programs.
+**_Note that you need to change to the build directory of the CLI system, and then run `sioo` from that directory or the system won't find all of the files required by the demo programs.-**
 
 **Missionaries and Cannibals Puzzle**
 There is a demo for the Missionaries and Cannibals puzzle that comes as a binary rete network dump. Again, starting in the sioo/cli directory, run `./SiOO` (start fresh from scratch) and try `rete-net -load demos/mac.rete` once it is loaded you can then run it, try 100 Decision Cycle groups: `run 100` run this command 3 to 7 times (it varies) to see the system solve the problem. Notice that it takes hundreds of steps. To watch it run straight through, try `init-soar` to reset the system and then do `run` by itself. The system will blaze through the puzzle leaving a trail of steps. 
