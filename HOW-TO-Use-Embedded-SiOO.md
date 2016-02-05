@@ -11,10 +11,11 @@ PSEUDOCODE:
 
     on_input_get(InputData);                   // callbacktriggered by an interrupt
 
-        update_working_memory_with(InputData); // Application specific update function using
-                                               // API calls into the kernel
+        update_working_memory_with(InputData); // Application specific update 
+                                               // function using kernel API calls
 
-        run_until_next_input()                 // Runs until an Operator calls the output function
+        run_until_next_input()                 // Runs until 
+                                               // an OP calls the output() function
                                                // or Sleep on OP NO CHANGE impasse
                                                // or Runs until next input interrupt
 ```
