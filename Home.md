@@ -12,7 +12,7 @@ https://github.com/Sonophoto/sioo/wiki/HOW-TO-Run-SiOO
 
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Demo-SiOO
 
-###HOW TO use the demos as reference designs:
+HOW-TO: Demos as Reference Designs
 
 https://github.com/Sonophoto/sioo/wiki/HOW-TO-Use-Embedded-SiOO
 
