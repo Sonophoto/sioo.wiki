@@ -1,4 +1,4 @@
-###HOW-TO Demos as Reference Designs
+#HOW-TO: Demos as Reference Designs
 
 **Background Information**
 
@@ -7,6 +7,8 @@ This is a command line based system that is optimized for the GCC compiler runni
 SiOO provides you a "Virtual Machine" that runs a rules "program" that you or your team-mate create to model the ability to apply intelligence to solving a problem or set of problems. Next, you choose any language that can call C functions and use it to implement your input and output functions and call SiOO kernel functions to execute your rules on the inputs and generate outputs.
 
 SiOO implements a wikilink: Declarative Language based on the tradition of OPS5/Soar style Production Rule Systems. Also SiOO throws a curve ball on all of this: THE primary difference is that SiOO is specifically built to interface with external data-streams in an embedded environment. So SiOO can be used as a CLI production system to do research problems just like Soar - but - SiOO is an acronym that is saying that the external state(i) and internal working memory(S) are linked in the sense that the State of the system at the end of ANY input cycle IS the state of the external environment (Think S.subscript(i)OO). This seems somewhat subtle at first but it directly informs the approach to designing domain rules. If State updates only come in every N cycles then N-1 cycles can be used for elaborations on memory, plugins executing asynchronous tasks, hypothetical reasoning or dropping into a power saving mode and waiting on an interrupt. Different modes can be used, but the default SiOO mode is to:
+
+**Big Picture of the Process Loop**
 
 ```
 PSEUDOCODE:
