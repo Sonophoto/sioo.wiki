@@ -1,24 +1,10 @@
 ###HOW-TO use the demos as Reference Designs
 
-**_First:_** 
-
-Using this system requires knowledge of traditional programming in C for a divergent array of machine targets and wikilink: Declarative Programming AKA wikilink: Knowledge Engineering with wikilink: Production Rule Systems. Declarative Programming can be very challenging if you have not had a chance to absorb this way of thinking about problem solving. You can find more info on that here: [Link to OUR Production Rules Page]
-
-**_However:_** 
-
-We believe SiOO is an excellent candidate to help you learn this programming paradigm because it combines important aspects of several programming paradigms including Imperative, Functional and Declarative. The system is fairly stable and able to run **Millions** of consecutive Decision Cycles. Our documentation stays up-to-date alongside code commits. Tutorial info and examples shipped with the first stable version. And it is based on Soar, the quiet 800 pound gorilla in the room with a pedigree that spans most of the history of man's modern quest for machine intelligence.
-
-**_Second:_** 
-
 This is a command line based system that is optimized for the GCC compiler running on GNU/Linux. Our design is optimizing for this target, we have nothing to gain by making it "portable" and in fact much to lose.
-
-**_Third:_** 
 
 SiOO provides you a "Virtual Machine" that runs a rules "program" that you or your team-mate create to model the ability to apply intelligence to solving a problem or set of problems. Next, you choose any language that can call C functions and use it to implement your input and output functions and call SiOO kernel functions to execute your rules on the inputs and generate outputs.
 
-**_Finally:_** 
-
-Also understand that this system SiOO is a curve ball on all of this: THE primary difference is that SiOO is specifically built to interface with external data-streams. So SiOO can be used as a CLI production system to do research problems just like Soar - but - SiOO is an acronym that is saying that the external state(i) and internal working memory(S) are linked in the sense that the State of the system at the end of ANY input cycle IS the state of the external environment. This seems somewhat subtle at first but it directly informs the approach to designing domain rules. If State updates only come in every N cycles then N-1 cycles can be used for elaborations on memory, plugins executing asynchronous tasks, hypothetical reasoning or dropping into a power saving mode and waiting on an interrupt. Different modes can be used, but the default SiOO mode is to:
+SiOO implements a wikilink: Declarative Language based on the tradition of OPS5/Soar style Production Rule Systems. Also SiOO throws a curve ball on all of this: THE primary difference is that SiOO is specifically built to interface with external data-streams in an embedded environment. So SiOO can be used as a CLI production system to do research problems just like Soar - but - SiOO is an acronym that is saying that the external state(i) and internal working memory(S) are linked in the sense that the State of the system at the end of ANY input cycle IS the state of the external environment (Think S.subscript(i)OO). This seems somewhat subtle at first but it directly informs the approach to designing domain rules. If State updates only come in every N cycles then N-1 cycles can be used for elaborations on memory, plugins executing asynchronous tasks, hypothetical reasoning or dropping into a power saving mode and waiting on an interrupt. Different modes can be used, but the default SiOO mode is to:
 
 ```
     on_input_get(InputData); // callbacktriggered by an interrupt
@@ -28,12 +14,32 @@ Also understand that this system SiOO is a curve ball on all of this: THE primar
                                                // or Sleep on OP NO CHANGE impasse
                                                // or Runs until next input interrupt
 ```
-        
 
+**_Big Picture Task Overview:_**
 
+Decompose your problem domain into a declarative model based on the Problem Space Computing Model.Now you have states, operators, inputs and outputs
+
+Write a set of rules that implement your states and operators.
+
+`sioo/cli/demos/toh.soar`
+
+Write an input function that reads your sensors and uses kernel functions to write these into your agents memory. Also write an output function that uses kernel functions to read your agents memory and write to actuators.
+
+`sioo/cli/demos/toh-demo.h`
+`sioo/cli/demos/toh-demo.c`
+
+Write an application that instantiates a soar kernel, creates an agent handle, connects your input and output functions as callback functions to the soar kernel, loads your domain rules and then initiates and controls the running of your rules.
+
+`sioo/cli/main.c`
+
+( **NOTE:** toh-demo is only one small part of the CLI executable but the principle remains of the controlling application, however you choose to do that :-)
+
+_Test and repeat until you are satisfied with the results._
+
+**_All Of The Details You Want:_**
 
 If you are the C programmer tasked with connecting the kernel to the outside world, that should be very easy.
-Go to the `sioo/cli` directory and read the code. start at main.c. The code in main is written in a sortof Literate Programming style and should quickly show you how to get the API up and running.
+Go to the `sioo/cli` directory and read the code. start at main.c. The code in main is written in a sort-of Literate Programming style and should quickly show you how to get the API up and running.
 
 Also read commands.c and look specifically at the kernel API call sequence for `toh-demo()` and `counter-demo()`
 these functions respectively define their IO callback functions in `sioo/cli/demos/toh.c` and `sioo/cli/demos/counter.c`
