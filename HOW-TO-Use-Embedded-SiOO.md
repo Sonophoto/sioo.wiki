@@ -1,5 +1,7 @@
 ###HOW-TO use the demos as Reference Designs
 
+**Background Information**
+
 This is a command line based system that is optimized for the GCC compiler running on GNU/Linux. Our design is optimizing for this target, we have nothing to gain by making it "portable" and in fact much to lose.
 
 SiOO provides you a "Virtual Machine" that runs a rules "program" that you or your team-mate create to model the ability to apply intelligence to solving a problem or set of problems. Next, you choose any language that can call C functions and use it to implement your input and output functions and call SiOO kernel functions to execute your rules on the inputs and generate outputs.
