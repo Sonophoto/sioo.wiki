@@ -1,12 +1,17 @@
-**We do NOT document Domain Modeling or Production Systems. Sorry.**
+##Production Systems Background:
 
-**Production Systems** background:
-
- Wikipedia has a decent article on "_Production Systems (Computer Science)_" if you need a starting point on how these types of software systems are used to model intelligent behaviour.
+Wikipedia has a decent article on "_Production Systems (Computer Science)_" which are software based rule processing systems used to model intelligent behaviour. These are different from "_Expert Systems_".
 
 https://en.wikipedia.org/wiki/Production_system_%28computer_science%29
 
+Production (Rule) Systems are one way of doing "_Knowledge Engineering_" here is a good background on what that is:
+
+https://en.wikipedia.org/wiki/Knowledge_engineering
+
 **Suggested Reading** includes:
+ _Rule Based Programming with OPS5_ by Thomas A. Cooper and Nancy Wogrin (Morgan Kaufmann)
+
+http://www.amazon.com/Rule-Based-Programming-With-Ops-5/dp/0934613516/
 
  _Unified Theories of Cognition_ by Allen Newell (Harvard Press),
 
