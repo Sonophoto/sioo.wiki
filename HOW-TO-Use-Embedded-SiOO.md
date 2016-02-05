@@ -28,7 +28,7 @@ PSEUDOCODE:
 
 Decompose your problem domain into a declarative model based on the Problem Space Computing Model.Now you have states, operators, inputs and outputs
 
-Write a set of rules that implement your states and operators.
+Write a set of rules that implement your states and operators. 
 
 `sioo/cli/demos/toh.soar`
 
@@ -40,6 +40,7 @@ Write an input function that reads your sensors and uses kernel functions to wri
 Write an application that instantiates a soar kernel, creates an agent handle, connects your input and output functions as callback functions to the soar kernel, loads your domain rules and then initiates and controls the running of your rules.
 
 `sioo/cli/main.c`
+`sioo/cli/commands.c`
 
 ( **NOTE:** toh-demo is only one small part of the CLI executable but the principle remains of the controlling application, however you choose to do that :-)
 
@@ -50,7 +51,7 @@ _Test and repeat until you are satisfied with the results._
 If you are the C programmer tasked with connecting the kernel to the outside world, that should be very easy.
 Go to the `sioo/cli` directory and read the code starting at `sioo/cli/main.c`. The code in main is written in a sort-of Literate Programming style and should quickly show you how to get the API up and running and how to shut it down cleanly. 
 
-Also read commands.c and look specifically at the kernel API call sequence for `interface_toh_demo()` and `interface_counter_demo()` These show how to reset the kernel, load domain rules, connect your input and output functions and setup other callbacks for the kernel.
+Also read `sioo/cli/commands.c` and look specifically at the kernel API call sequence for `interface_toh_demo()` and `interface_counter_demo()` These show how to reset the kernel, load domain rules, connect your input and output functions and setup other callbacks for the kernel.
 
 Finally, review the input and output functions themselves which are in `sioo/cli/demos/toh.c` and `sioo/cli/demos/counter.c`
 
