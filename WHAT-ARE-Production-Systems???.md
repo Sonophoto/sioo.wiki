@@ -9,6 +9,7 @@ Production (Rule) Systems are one way of doing "_Knowledge Engineering_" here is
 https://en.wikipedia.org/wiki/Knowledge_engineering
 
 **Suggested Reading** includes:
+
  _Rule Based Programming with OPS5_ by Thomas A. Cooper and Nancy Wogrin (Morgan Kaufmann)
 
 http://www.amazon.com/Rule-Based-Programming-With-Ops-5/dp/0934613516/
