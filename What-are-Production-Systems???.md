@@ -4,7 +4,7 @@ Wikipedia has a decent article on "_Production Systems (Computer Science)_" whic
 
 https://en.wikipedia.org/wiki/Production_system_%28computer_science%29
 
-Production (Rule) Systems are one way of doing "_Knowledge Engineering_" here is a good background on what it is:
+Production (Rule) Systems are one way of doing "_Knowledge Engineering_":
 
 https://en.wikipedia.org/wiki/Knowledge_engineering
 
