@@ -8,6 +8,4 @@
 
 `sioo/share/html-docs-8.5.2/` 
 
-####try typing `help` in the CLI
-
 #####More Details Coming Soon!
