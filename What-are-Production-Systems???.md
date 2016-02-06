@@ -1,6 +1,6 @@
 ##Production Systems Background:
 
-Wikipedia has a decent article on "_Production Systems (Computer Science)_" which are software based rule processing systems used to model intelligent behaviour. These are different from "_Expert Systems_".
+Wikipedia has a decent article on "_Production Systems (Computer Science)_" which are software based rule processing architectures used to model intelligent behaviour. These are different from "_Expert Systems_".
 
 https://en.wikipedia.org/wiki/Production_system_%28computer_science%29
 
