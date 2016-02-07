@@ -4,11 +4,11 @@ Wikipedia has a decent article on "_Production Systems (Computer Science)_" whic
 
 https://en.wikipedia.org/wiki/Production_system_%28computer_science%29
 
-Production (Rule) Systems are one way of doing "_Knowledge Engineering_":
+**Production (Rule) Systems** are one way of doing "_Knowledge Engineering_" which is the discipline of translating human task knowledge into machine readable "_domain knowledge_" over a "_data model_":
 
 https://en.wikipedia.org/wiki/Knowledge_engineering
 
-Cognitive Architectures are the machinery that implements this type of declarative knowledge:
+**Cognitive Architectures** are machines that implement this engineered knowledge according to a problem model. In Soar and SiOO this is the PSCM (Problem Space Computing Model)[1]. Variations in the underlying theory of the problem model lead to architectures that are specialized for applications, hardware, or scientific theories of human cognition. This pattern creates great variety in cognitive architectures:
 
 http://cogarch.org/index.php/Main_Page
 
@@ -33,7 +33,8 @@ http://www.amazon.com/Rule-Based-Programming-With-Ops-5/dp/0934613516/
  _Unified Theories of Cognition_ by Allen Newell (Harvard Press),
 
 http://www.amazon.com/Unified-Theories-Cognition-William-Lectures/dp/0674921011/
- 
+
+[1] 
 _The Soar Cognitive Architecture_ by John Laird (MIT Press).
 
 http://www.amazon.com/Soar-Cognitive-Architecture-John-Laird/dp/0262122960/
