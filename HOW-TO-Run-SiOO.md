@@ -2,7 +2,7 @@
 
 **The command to invoke `SiOO` is `SiOO`, for lc purists `sioo` works as well.**
 
-####read the wiki page on running the demos
+####read the wiki page on running the demos https://github.com/Sonophoto/sioo/wiki/HOW-TO-Demo-SiOO
 
 ####There is a set of html files documenting Soar 8.5.2 commands in:
 
