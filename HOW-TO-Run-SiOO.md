@@ -1,4 +1,4 @@
-##HOW TO run the SiOO Command Line Tools
+## HOW TO run the SiOO Command Line Tools
 
 **The command to invoke `SiOO` is `SiOO`, for lc purists `sioo` works as well.**
 
@@ -10,4 +10,4 @@
 
 https://github.com/Sonophoto/sioo/tree/SiOO-9.9.1-DEVO/share/html-docs-8.5.2
 
-#####More Details Coming Soon!
+##### More Details Coming Soon!
