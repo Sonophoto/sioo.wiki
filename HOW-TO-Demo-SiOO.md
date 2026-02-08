@@ -1,4 +1,4 @@
-###HOW-TO run the SiOO Command Line Demos
+### HOW-TO run the SiOO Command Line Demos
 
 **_Note that you need to change to the build directory of the CLI system, and then run `SiOO` from that directory or the system won't find all of the files required by the demo programs._**
 
