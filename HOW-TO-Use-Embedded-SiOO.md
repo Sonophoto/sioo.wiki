@@ -1,4 +1,4 @@
-#HOW-TO: Demos as Reference Designs
+# HOW-TO: Demos as Reference Designs
 
 **Background Information**
 
